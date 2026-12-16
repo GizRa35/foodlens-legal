@@ -17,14 +17,21 @@
 </head>
 <body>
 <h1>Ninni: Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 14 Aralık 2026 · Geliştirici: Gizem Kiraz Kaya · İletişim: gizem_kiraz35@hotmail.com</p>
+<p class="muted">Son güncelleme: 16 Aralık 2026 · Geliştirici: Gizem Kiraz Kaya · İletişim: gizem_kiraz35@hotmail.com</p>
 
 <p>Ninni, ebeveynler için bir bebek uyutma sesleri uygulamasıdır. Üyelik yoktur, sunucumuz yoktur. <strong>Ses kayıtların, uyku günlüğün ve ayarların yalnızca telefonunda kalır; bize gönderilmez.</strong></p>
 
 <h3>Mikrofon</h3>
 <ul>
   <li><strong>Kendi sesini kaydetme:</strong> Kaydettiğin pış pış veya ninni sesleri yalnızca telefonunda saklanır. İstediğin zaman uygulamadan silebilirsin.</li>
-  <li><strong>Ağlayınca otomatik başlatma</strong> (isteğe bağlı, varsayılan olarak kapalı): Zamanlayıcı bittikten sonra uygulama mikrofondan yalnızca <em>ses seviyesini</em> okur. Ses dinlenmez, yazıya çevrilmez, saklanmaz ve hiçbir yere gönderilmez. Seviye ölçümü için oluşan geçici dosya en geç 10 dakikada bir ve dinleme bittiğinde silinir.</li>
+  <li><strong>Ağlayınca otomatik başlatma</strong> (isteğe bağlı, varsayılan olarak kapalı): Bu özellik açıkken ses çalarken ve sonrasında uygulama mikrofondan yalnızca <em>ses seviyesini</em> okur. Ses dinlenmez, yazıya çevrilmez, saklanmaz ve hiçbir yere gönderilmez. Seviye ölçümü için oluşan geçici, çok düşük kaliteli dosya dinleme bittiğinde silinir.</li>
+</ul>
+
+<h3>Ebeveyn telefonu bildirimleri (isteğe bağlı)</h3>
+<ul>
+  <li>Bu özelliği kullanırsan, haber alacak telefon bir <strong>bildirim adresi</strong> (push token) oluşturur ve bunu QR kod ya da bağlantı ile bebeğin yanındaki telefona verir. Bu adres yalnızca o telefonda saklanır.</li>
+  <li>Bebek ağladığında bildirim, Expo (Expo, 650 Castro St, Mountain View, ABD) ve Apple/Google bildirim servisleri üzerinden iletilir. Bildirimde yalnızca “Bebek uyandı”, saat ve senin verdiğin telefon adı bulunur. Ses gönderilmez.</li>
+  <li>Eşleşmeyi istediğin zaman Ayarlar &gt; Ebeveyn telefonu bölümünden kaldırabilirsin. Kamera yalnızca QR kodu okutmak için kullanılır, görüntü saklanmaz.</li>
 </ul>
 
 <h3>Telefonda saklanan bilgiler</h3>
@@ -58,14 +65,21 @@
 <hr>
 
 <h1>Ninni: Privacy Policy</h1>
-<p class="muted">Last updated: December 14, 2026 · Developer: Gizem Kiraz Kaya · Contact: gizem_kiraz35@hotmail.com</p>
+<p class="muted">Last updated: December 16, 2026 · Developer: Gizem Kiraz Kaya · Contact: gizem_kiraz35@hotmail.com</p>
 
 <p>Ninni is a baby sleep sounds app for parents. There are no accounts and no server. <strong>Your recordings, sleep log and settings stay on your phone and are never sent to us.</strong></p>
 
 <h3>Microphone</h3>
 <ul>
   <li><strong>Recording your voice:</strong> Your shush or lullaby recordings are stored only on your device. You can delete them in the app at any time.</li>
-  <li><strong>Auto-restart on crying</strong> (optional, off by default): after the timer ends, the app reads only the microphone <em>volume level</em>. Audio is not listened to, transcribed, stored or sent anywhere. The temporary file used for level metering is deleted at least every 10 minutes and when listening stops.</li>
+  <li><strong>Auto-restart on crying</strong> (optional, off by default): while this is on, during and after playback the app reads only the microphone <em>volume level</em>. Audio is not listened to, transcribed, stored or sent anywhere. The temporary, very low-quality file used for level metering is deleted when listening stops.</li>
+</ul>
+
+<h3>Parent phone alerts (optional)</h3>
+<ul>
+  <li>If you use this feature, the phone that should get alerts creates a <strong>notification address</strong> (push token) and gives it to the phone next to the baby via QR code or link. It is stored only on that phone.</li>
+  <li>When the baby cries, the alert is delivered through Expo (650 Castro St, Mountain View, USA) and Apple/Google push services. It contains only “Baby is awake”, the time and the phone name you chose. No audio is sent.</li>
+  <li>You can remove a pairing at any time in Settings &gt; Parent phone. The camera is used only to scan the QR code; no images are stored.</li>
 </ul>
 
 <h3>Data stored on your device</h3>
